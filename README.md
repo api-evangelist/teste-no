@@ -1,4 +1,4 @@
-# teste-no
+# Teste.no
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,129 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-teste-no is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://teste.no/
+Teste.no provides continuous website testing and monitoring services, automatically detecting failures, regressions, security vulnerabilities, and performance issues. Users can run instant scans without signup, receiving detailed reports and actionable recommendations to improve site reliability and compliance. The platform offers a range of tests covering security headers, SSL/TLS configuration, response times, SEO metadata, cookie compliance, and mixed content detection, with both free and paid plans for deeper insights.
+
+**Areas:** Monitoring · Testing · Security · Performance · SEO · Accessibility · E‑commerce · API
+
+## Teste.no on APIs.io
+
+Everything profiled for Teste.no is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/teste-no/](https://apis.io/providers/teste-no/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Teste.no API](https://apis.io/apis/teste-no/testeno-api/) — API documented at https://teste.no/docs/api
+- [Teste.no API](https://apis.io/apis/teste-no/teste-no-api/) — Teste.no API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Teste No Webhooks](https://apis.io/asyncapis/teste-no/teste-no-webhooks/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [PostApiTrpcRunTriggerallRequest](https://apis.io/schemas/teste-no/teste-no-post-api-trpc-run-triggerall-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Teste No Context](https://apis.io/jsonld/teste-no/teste-no-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Teste.no API Rules](https://apis.io/rules/teste-no/teste-no-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Teste.no Authentication](https://apis.io/security/teste-no/teste-no-authentication/)
+- [Teste.no Domain Security](https://apis.io/security/teste-no/teste-no-domain-security/)
+- [Teste.no Vulnerability Disclosure](https://apis.io/security/teste-no/teste-no-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Teste.no Plans Pricing](https://apis.io/plans/teste-no/teste-no-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://teste.no/)
+- [Documentation](https://teste.no/docs)
+- [Getting started](https://teste.no/docs/getting-started)
+- [API reference](https://teste.no/docs/api)
+- [Pricing](https://teste.no/pricing)
+- [Security](https://teste.no/privacy)
+- [Terms of service](https://teste.no/terms)
+- [Privacy policy](https://teste.no/privacy)
+
+## API Evangelist rating
+
+**Kin Score 58.7** — strong · rubric 0.29.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 75.0 |
+| Contract quality | 56.1 |
+| Contract governance | 79.1 |
+| Operational transparency | 16.7 |
+| Developer ergonomics | 57.1 |
+| Access clarity | 59.1 |
+
+**Agent readiness 23.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | documented (partial credit) |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+
+**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/teste-no/](https://apis.io/providers/teste-no/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Teste.no: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/teste-no/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
