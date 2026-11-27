@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Teste.no provides continuous website testing and monitoring services, automatically detecting failures, regressions, security vulnerabilities, and performance issues. Users can run instant scans without signup, receiving detailed reports and actionable recommendations to improve site reliability and compliance. The platform offers a range of tests covering security headers, SSL/TLS configuration, response times, SEO metadata, cookie compliance, and mixed content detection, with both free and paid plans for deeper insights.
+teste-no is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
 
 **Areas:** Monitoring · Testing · Security · Performance · SEO · Accessibility · E‑commerce · API
 
@@ -72,10 +72,9 @@ Teste.no provides continuous website testing and monitoring services, automatica
 
 Everything profiled for Teste.no is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/teste-no/](https://apis.io/providers/teste-no/)** — or go straight to one of the APIs or properties below.
 
-### APIs (2)
+### APIs (1)
 
-- [Teste.no API](https://apis.io/apis/teste-no/testeno-api/) — API documented at https://teste.no/docs/api
-- [Teste.no API](https://apis.io/apis/teste-no/teste-no-api/) — Teste.no API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-26); not the provider's own document.
+- [API & MCP](https://apis.io/apis/teste-no/api-mcp/) — API tokens, CLI, and MCP tools for Teste.no.
 
 ### Published properties
 
@@ -86,24 +85,6 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Event-driven and webhook contracts.
 
 - [Teste No Webhooks](https://apis.io/asyncapis/teste-no/teste-no-webhooks/)
-
-#### JSON Schema (1)
-
-The data models the API reads and writes.
-
-- [PostApiTrpcRunTriggerallRequest](https://apis.io/schemas/teste-no/teste-no-post-api-trpc-run-triggerall-request/)
-
-#### JSON-LD (1)
-
-Linked-data contexts for the provider's vocabulary.
-
-- [Teste No Context](https://apis.io/jsonld/teste-no/teste-no-context/)
-
-#### Governance rules (1)
-
-Spectral rulesets for the provider's contracts.
-
-- [Teste.no API Rules](https://apis.io/rules/teste-no/teste-no-rules/)
 
 #### Security (3)
 
@@ -126,7 +107,6 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Website](https://teste.no/)
 - [Documentation](https://teste.no/docs)
 - [Getting started](https://teste.no/docs/getting-started)
-- [API reference](https://teste.no/docs/api)
 - [Pricing](https://teste.no/pricing)
 - [Security](https://teste.no/privacy)
 - [Terms of service](https://teste.no/terms)
@@ -134,18 +114,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.7** — strong · rubric 0.29.0 · scored 2026-11-26
+**Kin Score 41.2** — developing · rubric 0.28.0 · scored 2026-11-27
 
 | Facet | Score |
 |---|---|
-| Discoverability | 75.0 |
-| Contract quality | 56.1 |
-| Contract governance | 79.1 |
+| Discoverability | 58.9 |
+| Contract quality | 39.0 |
+| Contract governance | 0.0 |
 | Operational transparency | 16.7 |
-| Developer ergonomics | 57.1 |
+| Developer ergonomics | 50.0 |
 | Access clarity | 59.1 |
 
-**Agent readiness 23.3** — agent-aware
+**Agent readiness 24.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -158,7 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | — |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | verified |
+| Event Surface Described | unknown |
 | Agent Skills | — |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -169,13 +149,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
-| Operation Distinctiveness | — |
+| Operation Distinctiveness | na |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 30.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 25.5** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/teste-no/](https://apis.io/providers/teste-no/).
 
